@@ -49,34 +49,10 @@ Nhóm được giao **cả 3 ca**. Chia theo ca, mỗi người chủ trì Phầ
 | Ca | Phần A · Phiếu mổ xẻ (câu 1–7) + dòng thời gian | Phần B · 3 thẻ kiểm soát |
 |---|---|---|
 | Ca 1 · [Mars Climate Orbiter](docs/ho-so-ca/mars-climate-orbiter.md) | **L** | **L** |
-| Ca 2 · [London Whale](docs/ho-so-ca/london-whale.md) | **L** | **B** |
 | Ca 3 · [Robodebt](docs/ho-so-ca/robodebt.md) | **B** | **B** |
 | Soát chéo (rubric) | B soát phần của L | L soát phần của B |
 
-### 3b. Nếu chỉ làm 1 ca: chia theo tiêu chí rubric
-
-| Tiêu chí rubric | Điểm | Câu / mục trong REPORT | Chủ trì | Soát |
-|---|---:|---|---|---|
-| Quyết định bị thiếu | 20 | Phần A câu 1–4 | **L** | B |
-| Bằng chứng | 15 | cột "Bằng chứng" + Dòng thời gian | **L** | B |
-| Vai trò | 15 | Phần A câu 5 | **B** | L |
-| Kiểu hỏng | 10 | Phần A câu 6 | **B** | L |
-| Chi phí | 10 | Phần A câu 7 | **L** | B |
-| Thẻ kiểm soát | 20 | Phần B · Thẻ 1, 2, 3 | **B** (Thẻ 1, 2), **L** (Thẻ 3) | chéo |
-| Đáng làm không | 10 | dòng cuối mỗi thẻ + Đề xuất của nhóm | **B** | L |
-
-### 3c. Checklist cho mỗi ca
-
-- [ ] Câu 4 viết thành **một quyết định** (ai quyết cái gì), không phải lỗi kỹ thuật.
-- [ ] Mọi câu trả lời có cột bằng chứng: tệp + ngày/dòng; một bằng chứng không dùng cho hai tiêu chí.
-- [ ] Câu 5: một vai trò (owner/steward/custodian/consumer) + **một chức danh** + một câu lý do.
-- [ ] Câu 6: tên kiểu hỏng + **một dấu hiệu đo được** (hoặc lập luận vì sao không khớp).
-- [ ] Câu 7: đủ 3 loại (trực tiếp, làm lại, cơ hội); số ước đoán có **khoảng + giả định**.
-- [ ] Mỗi thẻ: ngưỡng cụ thể, đúng một người ký (chức danh), tự động trong hệ thống, bằng chứng để lại. Không có "nâng cao nhận thức".
-- [ ] "Đáng làm không": so `chi phí × số lần chạy` với `xác suất × thiệt hại`, ghi giả định.
-- [ ] Dòng thời gian có ghi rõ **thời gian phát hiện** (từ lúc lỗi bắt đầu đến lúc phát hiện).
-
-### 3d. Phần chung của REPORT
+### 3b. Phần chung của REPORT
 
 | # | Việc | Người | Xong |
 |---|---|---|---|
