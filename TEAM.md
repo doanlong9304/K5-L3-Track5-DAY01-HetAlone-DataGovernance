@@ -2,7 +2,7 @@
 
 - **Tên nhóm** HetAlone
 - **Lớp**
-- **Ca được giao** Ca 3 (Robodebt)
+- **Ca được giao** Ca 1 (Mars Climate Orbiter) và Ca 3 (Robodebt)
 
 ## Thành viên và phân công
 
@@ -10,8 +10,8 @@
 
 | STT | Họ và tên | MSSV | Vai trò | Phần việc phụ trách |
 |---:|---|---|---|---|
-| 1 | Đoàn Gia Long | | Trưởng nhóm, Steward dữ liệu, Người trình bày (Phần A) | Tóm tắt lãnh đạo Ca 3, cam kết nhóm, cột bảng doanh thu, nộp bài |
-| 2 | Đoàn Xuân Duy Bảo | 2A202603858 | Phụ trách quyền riêng tư, Phụ trách rủi ro AI, Người trình bày (Phần B) | Ca 3 (A+B), Đề xuất của nhóm, cột bảng chuyến đi (Luật 91/2025), soát chéo |
+| 1 | Đoàn Gia Long | | Trưởng nhóm, Steward dữ liệu, Người trình bày (Ca 1) | Báo cáo Ca 1, REPORT.md mục lục, cam kết nhóm, cột bảng doanh thu, soát Ca 3, nộp bài |
+| 2 | Đoàn Xuân Duy Bảo | 2A202603858 | Phụ trách quyền riêng tư, Phụ trách rủi ro AI, Người trình bày (Ca 3) | Báo cáo Ca 3, cột bảng chuyến đi (Luật 91/2025), soát Ca 1, tự kiểm handout 06 |
 
 ## INDIVIDUAL
 

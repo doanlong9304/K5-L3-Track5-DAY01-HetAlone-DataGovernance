@@ -2,7 +2,7 @@
 
 - **Nhóm:** HetAlone
 - **Thành viên:** L (Trưởng nhóm, Steward dữ liệu), B (Quyền riêng tư, Rủi ro AI); họ tên trong TEAM.md
-- **Ca được giao:** Ca 3 · Robodebt
+- **Ca được giao:** Ca 3 · Robodebt (người làm: B, người soát: L)
 
 Quy ước nguồn: "RC" = báo cáo Ủy ban Hoàng gia Robodebt, tập 1 (7/7/2023). Số trang là số in trên báo cáo; bản gốc lưu ở `docs/nguon/`, bảng đối chiếu ở `docs/nguon/doi-chieu-nguon.md`. Số ước đoán đều ghi khoảng và giả định.
 
