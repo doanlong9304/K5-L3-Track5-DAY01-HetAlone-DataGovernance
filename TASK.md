@@ -12,7 +12,7 @@ Phân công cho nhóm 2 người: **L** (Đoàn Gia Long) và **B** (Đoàn Xuâ
 | Steward dữ liệu | **L** | giữ định nghĩa, quy tắc chất lượng; soát tính nhất quán thuật ngữ trong REPORT |
 | Phụ trách quyền riêng tư | **B** | đối chiếu Luật 91/2025 (handout 09), soát chỗ dùng dữ liệu cá nhân |
 | Phụ trách rủi ro AI | **B** | theo dõi mô hình CaseCo, ba điểm kiểm soát AI; soát các thẻ kiểm soát có dính AI |
-| Người trình bày | **L + B** | L trình bày Phần A, B trình bày Phần B (2 phút) |
+| Người trình bày | **L + B** | mỗi người trình bày ca của mình (2 phút mỗi ca) |
 
 → Cập nhật cột "Vai trò" và "Phần việc phụ trách" trong [`TEAM.md`](TEAM.md) theo bảng này.
 
@@ -26,7 +26,7 @@ Phân công cho nhóm 2 người: **L** (Đoàn Gia Long) và **B** (Đoàn Xuâ
 | 1.4 | Đọc trích luật: [Luật Dữ liệu 60/2024](docs/handouts/08-trich-luat-du-lieu-60-2024.md) | L | [ ] |
 | 1.5 | Đọc trích luật: [Luật BVDLCN 91/2025](docs/handouts/09-trich-luat-bao-ve-du-lieu-ca-nhan-91-2025.md) | B | [ ] |
 | 1.6 | Mở [`example.ipynb`](example.ipynb) xem dữ liệu và hình `L.viz.*` trông ra sao | L, B | [ ] |
-| 1.7 | Tạo repo nhóm `K5-L3-Track5-DAY01-Alone-DataGovernance`, mời B vào | L | [ ] |
+| 1.7 | Tạo repo nhóm `K5-L3-Track5-DAY01-HetAlone-DataGovernance`, mời B vào | L | [x] |
 
 ## 2. Ba vòng khởi động (trong lớp, cá nhân rồi so cặp, không chấm)
 
@@ -38,36 +38,45 @@ Phân công cho nhóm 2 người: **L** (Đoàn Gia Long) và **B** (Đoàn Xuâ
 
 Ghi lại các điểm hai người bất đồng: đó là nguyên liệu cho phần lập luận ở REPORT.
 
-## 3. Lab · Mổ xẻ sự cố → `capstone/alone/REPORT.md` (chấm 100 điểm)
+## 3. Lab · Mổ xẻ sự cố → `capstone/hetalone/` (chấm 100 điểm)
 
-Nhóm được giao **cả 3 ca**. Chia theo ca, mỗi người chủ trì Phần A + Phần B của ca mình; ca London Whale chia đôi để khối lượng cân bằng.
+Mỗi người làm **một ca** và viết **một báo cáo riêng** theo đầy đủ [`REPORT_TEMPLATE.md`](REPORT_TEMPLATE.md) (tóm tắt lãnh đạo, dòng thời gian, Phần A, 3 thẻ ở Phần B, đề xuất). Người kia soát chéo theo rubric.
 
-> ⚠️ `REPORT_TEMPLATE.md` chỉ có chỗ cho một ca. **Hỏi giảng viên** trước: nộp 1 REPORT có 3 mục (mỗi ca một bộ Phần A + Phần B), hay chọn 1 ca chính? Nếu chỉ cần 1 ca, cả hai làm chung ca được chọn theo cách chia ở mục 3b.
+> ⚠️ Handout 05 ghi "mỗi nhóm nhận **một ca**". Nhóm làm 2 ca là làm thêm: **xác nhận với giảng viên** rằng nộp 2 báo cáo được chấp nhận, và hỏi bài nào được dùng để chấm điểm nhóm.
 
 ### 3a. Phân công theo ca
 
-| Ca | Phần A · Phiếu mổ xẻ (câu 1–7) + dòng thời gian | Phần B · 3 thẻ kiểm soát |
-|---|---|---|
-| Ca 1 · [Mars Climate Orbiter](docs/ho-so-ca/mars-climate-orbiter.md) | **L** | **L** |
-| Ca 3 · [Robodebt](docs/ho-so-ca/robodebt.md) | **B** | **B** |
-| Soát chéo (rubric) | B soát phần của L | L soát phần của B |
+| Ca | Người làm | Tệp báo cáo | Người soát |
+|---|---|---|---|
+| Ca 1 · [Mars Climate Orbiter](docs/ho-so-ca/mars-climate-orbiter.md) | **L** | `capstone/hetalone/REPORT-ca1-mars-climate-orbiter.md` | B |
+| Ca 3 · [Robodebt](docs/ho-so-ca/robodebt.md) | **B** | `capstone/hetalone/REPORT-ca3-robodebt.md` | L |
 
-### 3b. Phần chung của REPORT
+### 3b. Việc trong mỗi báo cáo (mỗi người tự làm cho ca của mình)
+
+| # | Việc | Xong (L) | Xong (B) |
+|---|---|---|---|
+| 3.1 | Chép `REPORT_TEMPLATE.md` thành tệp báo cáo của ca mình, điền Nhóm / Thành viên / Ca | [ ] | [ ] |
+| 3.2 | Dòng thời gian (ghi rõ thời gian phát hiện) + Phần A câu 1–7, mỗi câu có bằng chứng | [ ] | [ ] |
+| 3.3 | Phần B: 3 thẻ kiểm soát, mỗi thẻ có "Đáng làm không" | [ ] | [ ] |
+| 3.4 | "Đề xuất của nhóm": kiểm soát "rẻ nhất mà vẫn chặn được sự cố" + bảng việc cần làm | [ ] | [ ] |
+| 3.5 | "Tóm tắt cho lãnh đạo" (viết **sau cùng**, ≤ 3 câu) | [ ] | [ ] |
+| 3.6 | Viết theo lối không đổ lỗi: ghi chức danh, không ghi tên người | [ ] | [ ] |
+
+### 3c. Tệp `REPORT.md` chung
+
+`L.check_submission` bắt buộc có tệp tên đúng `REPORT.md` và chỉ kiểm dấu "…" trong tệp đó. Vì vậy:
 
 | # | Việc | Người | Xong |
 |---|---|---|---|
-| 3.1 | Tạo `capstone/alone/REPORT.md` từ `REPORT_TEMPLATE.md`, điền Nhóm / Thành viên / Ca | L | [ ] |
-| 3.2 | "Đề xuất của nhóm": chọn kiểm soát "rẻ nhất mà vẫn chặn được sự cố" + bảng việc cần làm (chức danh, hạn, ưu tiên) | B viết, L chốt | [ ] |
-| 3.3 | "Tóm tắt cho lãnh đạo" (viết **sau cùng**, ≤ 3 câu) | L | [ ] |
-| 3.4 | Viết theo lối không đổ lỗi: ghi chức danh, không ghi tên người | L, B | [ ] |
+| 3.7 | Tạo `capstone/hetalone/REPORT.md` làm trang mục lục: tên nhóm, thành viên, 2 ca, đường dẫn tới 2 tệp báo cáo (không để dấu "…") | **L** | [ ] |
 
 ## 4. Capstone · Làm quen CaseCo (handout 06)
 
 | # | Việc | Tệp | Người | Xong |
 |---|---|---|---|---|
-| 4.1 | Bản cam kết nhóm: mục tiêu, cách chốt khi bất đồng, lịch, nơi lưu | `capstone/alone/cam-ket-nhom.md` | **L** viết, B duyệt | [ ] |
-| 4.2 | Bản đồ vai trò · cột **Bảng doanh thu theo kênh** (owner, steward, custodian, consumer, thuật ngữ Luật 60/2024, các câu hỏi) | `capstone/alone/ban-do-vai-tro.md` | **L** | [ ] |
-| 4.3 | Bản đồ vai trò · cột **Bảng dữ liệu chuyến đi** (gồm vai trò theo Luật 91/2025, vì có dữ liệu cá nhân) | `capstone/alone/ban-do-vai-tro.md` | **B** | [ ] |
+| 4.1 | Bản cam kết nhóm: mục tiêu, cách chốt khi bất đồng, lịch, nơi lưu | `capstone/hetalone/cam-ket-nhom.md` | **L** viết, B duyệt | [ ] |
+| 4.2 | Bản đồ vai trò · cột **Bảng doanh thu theo kênh** (owner, steward, custodian, consumer, thuật ngữ Luật 60/2024, các câu hỏi) | `capstone/hetalone/ban-do-vai-tro.md` | **L** | [ ] |
+| 4.3 | Bản đồ vai trò · cột **Bảng dữ liệu chuyến đi** (gồm vai trò theo Luật 91/2025, vì có dữ liệu cá nhân) | `capstone/hetalone/ban-do-vai-tro.md` | **B** | [ ] |
 | 4.4 | Dòng "Câu nào nhóm chưa trả lời được?": mỗi người góp ít nhất 1 câu | `ban-do-vai-tro.md` | L, B | [ ] |
 | 4.5 | Chạy 5 mục "Tự kiểm trước khi nộp" của handout 06 | | B soát, L xác nhận | [ ] |
 
@@ -87,8 +96,9 @@ Làm trong [`starter.ipynb`](starter.ipynb), dùng `con.sql(...).df()`.
 
 | # | Việc | Người | Xong |
 |---|---|---|---|
-| 6.1 | Soát chéo toàn bộ REPORT theo bảng rubric, tự chấm thử từng tiêu chí | L, B | [ ] |
-| 6.2 | `python -c "import labkit as L; L.check_submission('capstone/alone')"`: không thiếu tệp, không còn "…" | **L** | [ ] |
+| 6.1 | Soát chéo báo cáo của nhau theo bảng rubric, tự chấm thử từng tiêu chí (B soát ca 1, L soát ca 3) | L, B | [ ] |
+| 6.2 | `python -c "import labkit as L; L.check_submission('capstone/hetalone')"`: không thiếu tệp, `REPORT.md` không còn "…" | **L** | [ ] |
+| 6.2b | Tự kiểm 2 tệp báo cáo riêng không còn "…" (`check_submission` không kiểm 2 tệp này): `grep -c "…" capstone/hetalone/REPORT-ca*.md` phải ra 0 | L, B | [ ] |
 | 6.3 | Điền `TEAM.md`: dòng thành viên 2 (B tự điền họ tên, MSSV) + vai trò, phần việc | L, B | [ ] |
 | 6.4 | Mục `INDIVIDUAL` trong `TEAM.md`: mỗi người tự viết 1 việc đã làm + 1 điều học được | L, B (mỗi người phần mình) | [ ] |
 | 6.5 | Phiếu ra lớp (cá nhân, 7 phút): một quyết định chưa có người chịu trách nhiệm + chức danh nghiệp vụ nên giữ + một câu lý do | L, B (mỗi người tự làm) | [ ] |
@@ -98,8 +108,8 @@ Làm trong [`starter.ipynb`](starter.ipynb), dùng `con.sql(...).df()`.
 
 | | L | B |
 |---|---|---|
-| Vai nhóm | Trưởng nhóm, Steward dữ liệu, trình bày Phần A | Quyền riêng tư, Rủi ro AI, trình bày Phần B |
-| Lab (3 ca) | Ca 1 (A + B), Ca 2 Phần A, Tóm tắt lãnh đạo | Ca 3 (A + B), Ca 2 Phần B, Đề xuất của nhóm |
+| Vai nhóm | Trưởng nhóm, Steward dữ liệu, trình bày ca 1 | Quyền riêng tư, Rủi ro AI, trình bày ca 3 |
+| Lab | Báo cáo đầy đủ ca 1 (Mars Climate Orbiter), `REPORT.md` mục lục, soát ca 3 | Báo cáo đầy đủ ca 3 (Robodebt), soát ca 1 |
 | Capstone | Cam kết nhóm, cột bảng doanh thu | Cột bảng chuyến đi (Luật 91/2025), tự kiểm |
 | Notebook | Bước 1, 2 | Bước 3, 4 |
 | Nộp bài | check_submission, commit/push | soát chéo |
