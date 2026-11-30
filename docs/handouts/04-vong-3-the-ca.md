@@ -12,6 +12,6 @@ Với mỗi thẻ, ghi: thiếu **một người, một quy tắc hay một bư�
 
 | Ca | Thiếu gì | Chuỗi đứt ở đâu | Bằng chứng trong thẻ |
 |---|---|---|---|
-| Tàu sao Hỏa | | | |
-| London Whale | | | |
-| Robodebt | | | |
+| Tàu sao Hỏa | không có ai được giao nhận vấn đề và đưa nó vào xử lý chính thức. | Giữa ② và ③. Đã có người thấy lỗi, nhưng không ai đưa nó thành quyết định chính thức. | "Sai lệch đã được nhận thấy từ tháng 4/1999… Những người thấy trao đổi qua email; vấn đề không vào quy trình xử lý bất thường chính thức." |
+| London Whale | không có cổng chặn để xác nhận điều kiện phê duyệt đã xong trước khi đưa mô hình vào dùng. | Ở bước ③. Đã có quyết định chính thức kèm điều kiện, nhưng không ai buộc điều kiện đó phải được thực hiện. Vì vậy lỗi trong bảng tính cũng không ai thấy. | "Được phê duyệt kèm điều kiện phải xây cơ sở dữ liệu nạp tự động. Mô hình được đưa vào dùng khi điều kiện chưa xong." |
+| Robodebt | không có quy định bắt buộc cách tính của hệ thống phải được đối chiếu với luật trước khi tự động hóa | Giữa ① và ②. Lỗi nằm ngay trong cách tính và tồn tại nhiều năm mà không được phát hiện và xử lý chính thức | "Lấy trung bình thu nhập, trong khi luật tính theo thu nhập thực của từng kỳ. Cách tính này chạy nhiều năm trước khi bị dừng." |
