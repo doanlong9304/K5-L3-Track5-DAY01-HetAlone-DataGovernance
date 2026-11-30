@@ -1,8 +1,8 @@
 # TEAM · Track 5 · Day 01
 
-- **Tên nhóm**
-- **Lớp**
-- **Ca được giao**
+- **Tên nhóm**: HetAlone
+- **Lớp**: L3-Track5
+- **Ca được giao**:
 
 ## Thành viên và phân công
 
@@ -10,7 +10,7 @@
 
 | STT | Họ và tên | MSSV | Vai trò | Phần việc phụ trách |
 |---:|---|---|---|---|
-| 1 | | | | |
+| 1 |Đoàn Gia Long |2A202603443| | |
 | 2 | | | | |
 
 ## INDIVIDUAL
