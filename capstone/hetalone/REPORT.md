@@ -1,7 +1,7 @@
 # Báo cáo nhóm HetAlone · Mục lục
 
 - **Nhóm:** HetAlone
-- **Thành viên:** L (Trưởng nhóm, Steward dữ liệu), B (Phụ trách quyền riêng tư, Phụ trách rủi ro AI); họ tên trong [TEAM.md](../../TEAM.md)
+- **Thành viên:** Đoàn Gia Long (Trưởng nhóm, Steward dữ liệu), Đoàn Xuân Duy Bảo (Phụ trách quyền riêng tư, Phụ trách rủi ro AI)
 - **Ca được giao:** 2 ca, mỗi ca một báo cáo đầy đủ theo REPORT_TEMPLATE.md
 
 | Ca | Báo cáo | Người làm | Người soát |

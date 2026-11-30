@@ -11,9 +11,9 @@ Nguồn chính: NASA, *Mars Climate Orbiter Mishap Investigation Board Phase I R
 
 ## Tóm tắt cho lãnh đạo (viết sau cùng, tối đa 3 câu)
 
-- **Kết luận:** …
-- **Con số đáng chú ý nhất:** …
-- **Đề nghị:** …
+- **Kết luận:** Tàu Mars Climate Orbiter mất ngày 23/9/1999 không phải vì thiếu quy định, mà vì quy định đơn vị (SIS) và quy trình báo bất thường (ISA) không ai thực thi: sai lệch bị thấy từ 4/1999 nhưng chỉ trao đổi qua email, không có người được giao quyền chốt.
+- **Con số đáng chú ý nhất:** Lỗi bị thấy khoảng 5–6 tháng trước khi mất tàu, nhưng chỉ được xác định chính thức 6 ngày sau khi tàu đã mất (29/9/1999), làm mất con tàu trị giá khoảng 125 triệu USD.
+- **Đề nghị:** Kỹ sư trưởng phần mềm mặt đất của dự án triển khai kiểm tra tự động đơn vị và khoảng giá trị cho mọi file AMD trước khi nạp, và Giám đốc dự án Mars Polar Lander bổ nhiệm Mission Manager; cả hai xong trước EDL của Mars Polar Lander (3/12/1999).
 
 ## Dòng thời gian
 
@@ -89,8 +89,11 @@ Từ lúc lỗi bắt đầu đến lúc được phát hiện và xử lý. Kho
 
 Kiểm soát nhóm đề cử là "rẻ nhất mà vẫn chặn được sự cố", và lý do (một đoạn ngắn):
 
-…
+**Thẻ 1: Kiểm tra hợp đồng dữ liệu (đơn vị và khoảng giá trị) cho mọi file AMD trước khi nạp vào phần mềm dẫn đường.** Đây là thẻ rẻ nhất trong ba thẻ: xây mất khoảng 2–4 tuần công (khoảng 20–40 nghìn USD), mỗi lần chạy gần như không tốn gì. Lợi ích kỳ vọng ước tính 1,25–6,25 triệu USD, gấp hơn 30 lần chi phí. Thẻ này cũng chặn sự cố sớm nhất: nó chặn ngay ở khâu nạp, tức là ở bước ① "lỗi tồn tại" của chuỗi. Thẻ này không cần ai nhớ mà báo cáo lên. Ca MCO cho thấy việc báo lên bằng con người đã thất bại, vì người thấy lỗi chỉ trao đổi qua email. 
 
 | Việc cần làm | Chủ trì (một chức danh) | Hạn | Ưu tiên (cao, vừa, thấp) |
 |---|---|---|---|
-| … | … | … | … |
+| Triển khai Thẻ 1: kiểm tra hợp đồng dữ liệu (đơn vị, khoảng giá trị) cho mọi file AMD trước khi nạp vào phần mềm dẫn đường | Kỹ sư trưởng phần mềm mặt đất của dự án | Trước EDL của Mars Polar Lander (3/12/1999) | Cao |
+| Triển khai Thẻ 2: sai số dẫn đường vượt ngưỡng thì tự mở phiếu ISA, phiếu phải đóng trước lần hiệu chỉnh kế tiếp | Trưởng đội Dẫn đường (Navigation Team Chief) | Trước lần hiệu chỉnh quỹ đạo kế tiếp của Mars Polar Lander | Vừa |
+| Bổ nhiệm Mission Manager cho dự án, có quyền ký cổng go/no-go | Giám đốc dự án Mars Polar Lander | Trước EDL của Mars Polar Lander (3/12/1999) | Cao |
+| Triển khai Thẻ 3: cổng go/no-go bắt buộc quyết định TCM-5 bằng văn bản trước điểm tới hạn | Mission Manager | Trước EDL của Mars Polar Lander (3/12/1999) | Cao |

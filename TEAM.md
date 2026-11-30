@@ -24,5 +24,5 @@ Mỗi thành viên sao chép mẫu dưới đây và điền phần của mình.
 
 ### DoanGiaLong-2A202603443
 
-- **Phần tôi đã đóng góp**
-- **Điều tôi học được**
+- **Phần tôi đã đóng góp:** làm Phần A (phiếu mổ xẻ), Phần B (3 thẻ kiểm soát), dòng thời gian và kế hoạch hành động cho ca 1 Mars Climate Orbiter. Những việc tôi phải tự quyết và kiểm tra: chọn Thẻ 1 làm kiểm soát đề cử; chọn "mở phiếu ISA" thay vì "làm TCM-5" làm quyết định bị thiếu; chọn mốc "được xử lý" là ngày công bố báo cáo MIB (10/11/1999); đối chiếu từng câu với rubric và kiểm tra lại số trang trong báo cáo gốc. Đối chiếu các dữ kiện ngoài hồ sơ ca với báo cáo gốc và ghi lại trang trong `docs/nguon/doi-chieu-nguon.md`. Thảo luận nhóm và cùng làm các handouts 
+- **Điều tôi học được:** khi dựng dòng thời gian là lỗi bị thấy gần như ngay khi bắt đầu tác động (4/1999), nhưng phải 5–6 tháng sau, tức 6 ngày sau khi tàu đã mất (29/9/1999), mới được xác định chính thức. Thời gian phát hiện dài không phải do lỗi khó tìm, mà do không có người được giao quyền chốt và không có quy trình buộc phải chốt. Thấy lỗi chưa đủ: phải có một người và một bước kiểm tra biến cái "thấy" thành quyết định.
